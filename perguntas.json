@@ -1,0 +1,223 @@
+[
+  {
+    "pergunta": "Qual função orgânica é formada apenas por átomos de carbono e hidrogênio?",
+    "alternativas": [
+      "Éter",
+      "Haleto orgânico",
+      "Hidrocarboneto",
+      "Álcool"
+    ],
+    "correta": 2,
+    "explicacao": "Hidrocarbonetos, como o metano e o propano, têm somente carbono e hidrogênio."
+  },
+  {
+    "pergunta": "O clorometano possui um átomo de cloro ligado a um carbono saturado, que não faz parte de anel aromático. Qual é a função?",
+    "alternativas": [
+      "Haleto de arila",
+      "Amina",
+      "Tioéter",
+      "Haleto de alquila"
+    ],
+    "correta": 3,
+    "explicacao": "Nos haletos de alquila, o halogênio está ligado a um carbono saturado."
+  },
+  {
+    "pergunta": "No clorobenzeno, o átomo de cloro está ligado diretamente ao anel aromático. Qual é a função?",
+    "alternativas": [
+      "Haleto de alquila",
+      "Haleto de arila",
+      "Hidrocarboneto",
+      "Fenol"
+    ],
+    "correta": 1,
+    "explicacao": "Nos haletos de arila, o halogênio está ligado a um carbono do anel aromático."
+  },
+  {
+    "pergunta": "O etanol, presente nas bebidas alcoólicas e no combustível, pertence a qual função?",
+    "alternativas": [
+      "Éter",
+      "Enol",
+      "Álcool",
+      "Fenol"
+    ],
+    "correta": 2,
+    "explicacao": "Álcoois têm hidroxila ligada a carbono saturado."
+  },
+  {
+    "pergunta": "Qual função possui hidroxila ligada diretamente a um carbono do anel aromático?",
+    "alternativas": [
+      "Enol",
+      "Fenol",
+      "Álcool",
+      "Éter"
+    ],
+    "correta": 1,
+    "explicacao": "No fenol, a hidroxila está presa ao anel benzênico."
+  },
+  {
+    "pergunta": "Qual função possui hidroxila ligada a um carbono que faz dupla ligação com outro carbono?",
+    "alternativas": [
+      "Álcool",
+      "Cetona",
+      "Enol",
+      "Fenol"
+    ],
+    "correta": 2,
+    "explicacao": "No enol, a hidroxila está em carbono de dupla ligação. Ele costuma ser instável e se converter em aldeído ou cetona."
+  },
+  {
+    "pergunta": "Qual função possui um átomo de oxigênio entre dois carbonos, sem carbonila?",
+    "alternativas": [
+      "Éster",
+      "Álcool",
+      "Cetona",
+      "Éter"
+    ],
+    "correta": 3,
+    "explicacao": "Os éteres têm oxigênio entre dois grupos de carbono. A ausência de carbonila os diferencia dos ésteres."
+  },
+  {
+    "pergunta": "A propanona, conhecida como acetona e usada para remover esmalte, pertence a qual função?",
+    "alternativas": [
+      "Ácido carboxílico",
+      "Cetona",
+      "Éter",
+      "Aldeído"
+    ],
+    "correta": 1,
+    "explicacao": "Nas cetonas, a carbonila fica entre dois carbonos."
+  },
+  {
+    "pergunta": "Qual função tem a carbonila na ponta da cadeia, ligada a um hidrogênio?",
+    "alternativas": [
+      "Cetona",
+      "Ácido carboxílico",
+      "Aldeído",
+      "Éster"
+    ],
+    "correta": 2,
+    "explicacao": "Nos aldeídos, a carbonila é terminal e está ligada a um hidrogênio, como no metanal."
+  },
+  {
+    "pergunta": "O ácido acético, presente no vinagre, pertence a qual função?",
+    "alternativas": [
+      "Éster",
+      "Aldeído",
+      "Anidrido de ácido",
+      "Ácido carboxílico"
+    ],
+    "correta": 3,
+    "explicacao": "Ácidos carboxílicos possuem o grupo carboxila, formado por carbonila e hidroxila no mesmo carbono."
+  },
+  {
+    "pergunta": "Qual função possui dois grupos acila ligados a um mesmo átomo de oxigênio, formada pela desidratação de dois ácidos carboxílicos?",
+    "alternativas": [
+      "Éter",
+      "Anidrido de ácido",
+      "Éster",
+      "Ácido carboxílico"
+    ],
+    "correta": 1,
+    "explicacao": "O anidrido de ácido tem a estrutura de duas carbonilas ligadas por um oxigênio."
+  },
+  {
+    "pergunta": "Muitos aromas de frutas vêm de compostos formados pela reação entre um ácido carboxílico e um álcool. Qual é a função desses compostos?",
+    "alternativas": [
+      "Lactona",
+      "Anidrido de ácido",
+      "Éter",
+      "Éster"
+    ],
+    "correta": 3,
+    "explicacao": "Ésteres têm carbonila ligada a um oxigênio que, por sua vez, se liga a outro carbono."
+  },
+  {
+    "pergunta": "Qual é a melhor descrição de uma lactona?",
+    "alternativas": [
+      "Amida cíclica",
+      "Cetona cíclica",
+      "Éster cíclico, com o grupo éster dentro de um anel",
+      "Éter cíclico, sem carbonila"
+    ],
+    "correta": 2,
+    "explicacao": "Lactonas são ésteres cíclicos. As amidas cíclicas têm outro nome: lactamas."
+  },
+  {
+    "pergunta": "Qual função possui nitrogênio ligado a carbonos por ligações simples, sem carbonila?",
+    "alternativas": [
+      "Amida",
+      "Nitrila",
+      "Amina",
+      "Imina"
+    ],
+    "correta": 2,
+    "explicacao": "As aminas são derivadas da amônia, com um ou mais hidrogênios substituídos por grupos de carbono."
+  },
+  {
+    "pergunta": "Qual função possui uma ligação dupla entre carbono e nitrogênio?",
+    "alternativas": [
+      "Amina",
+      "Amida",
+      "Nitrila",
+      "Imina"
+    ],
+    "correta": 3,
+    "explicacao": "A imina tem o grupo carbono dupla ligação nitrogênio."
+  },
+  {
+    "pergunta": "Qual função possui uma ligação tripla entre carbono e nitrogênio?",
+    "alternativas": [
+      "Nitrila",
+      "Imina",
+      "Amina",
+      "Amida"
+    ],
+    "correta": 0,
+    "explicacao": "A nitrila, também chamada de cianeto orgânico, tem o grupo carbono tripla ligação nitrogênio."
+  },
+  {
+    "pergunta": "Qual função é análoga ao álcool, mas com enxofre no lugar do oxigênio, formando o grupo SH?",
+    "alternativas": [
+      "Tiol",
+      "Éter",
+      "Tioéter",
+      "Álcool"
+    ],
+    "correta": 0,
+    "explicacao": "Os tióis possuem o grupo SH e são conhecidos pelo cheiro forte.",
+    "audio": "Qual função é análoga ao álcool, mas com enxofre no lugar do oxigênio, formando o grupo S H?"
+  },
+  {
+    "pergunta": "Qual função possui um átomo de enxofre entre dois carbonos?",
+    "alternativas": [
+      "Haleto de alquila",
+      "Tioéter",
+      "Tiol",
+      "Éter"
+    ],
+    "correta": 1,
+    "explicacao": "O tioéter é o análogo sulfurado do éter."
+  },
+  {
+    "pergunta": "Qual função possui nitrogênio ligado diretamente a uma carbonila?",
+    "alternativas": [
+      "Éster",
+      "Amida",
+      "Imina",
+      "Amina"
+    ],
+    "correta": 1,
+    "explicacao": "Amidas têm o grupo carbonila ligado a nitrogênio, como na ureia e nas proteínas."
+  },
+  {
+    "pergunta": "Qual hidrocarboneto possui pelo menos uma dupla ligação entre carbonos, sem anel aromático?",
+    "alternativas": [
+      "Haleto de alquila",
+      "Alcano",
+      "Alcino",
+      "Alceno"
+    ],
+    "correta": 3,
+    "explicacao": "Alcenos têm dupla ligação entre carbonos. Alcanos têm apenas ligações simples, e alcinos têm tripla ligação."
+  }
+]
